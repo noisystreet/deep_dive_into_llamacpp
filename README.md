@@ -9,7 +9,8 @@
 
 ## 文档
 
-仓库：<https://github.com/noisystreet/deep_dive_into_llamacpp>
+- 仓库：<https://github.com/noisystreet/deep_dive_into_llamacpp>
+- 在线阅读：<https://noisystreet.github.io/deep_dive_into_llamacpp/>
 
 ## 目录结构
 

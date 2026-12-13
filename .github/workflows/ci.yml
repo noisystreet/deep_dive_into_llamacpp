@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
-    branches: [master]
+    branches: [main]
   schedule:
     # 每周一 UTC 06:00 运行链接检查（北京时间 14:00）
     - cron: '0 6 * * 1'
@@ -46,7 +46,7 @@ jobs:
           path: _build/html
 
   deploy:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment:
